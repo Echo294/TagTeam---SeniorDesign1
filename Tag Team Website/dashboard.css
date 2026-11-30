@@ -1,0 +1,503 @@
+
+* {
+    box-sizing: border-box;
+}
+
+/* ==============================
+   PAGE
+============================== */
+
+body.dashboard-page {
+    display: block;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: #303236;
+    color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    text-align: left;
+    isolation: isolate;
+}
+
+.dashboard-page #tagteam-background {
+    opacity: 0.45;
+    z-index: 0;
+}
+
+.dashboard-page .dashboard-nav,
+.dashboard-page .dashboard-main {
+    position: relative;
+    z-index: 1;
+}
+
+/* ==============================
+   NAVIGATION
+============================== */
+
+.dashboard-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 7%;
+    background: rgba(24, 26, 29, 0.97);
+    border-bottom: 1px solid #55585c;
+}
+
+.dashboard-nav .brand {
+    color: white;
+    font-size: 26px;
+    font-weight: 900;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.dashboard-nav .brand span {
+    color: #60a5fa;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: #c0c3c8;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #60a5fa;
+}
+
+/* ==============================
+   MAIN CONTENT
+============================== */
+
+.dashboard-main {
+    width: min(1050px, 90%);
+    margin: 40px auto;
+    padding-bottom: 100px;
+    text-align: left;
+}
+
+/* ==============================
+   WELCOME SECTION
+============================== */
+
+.welcome-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    margin-bottom: 30px;
+    padding: 25px 0;
+}
+
+.welcome-text {
+    flex: 1;
+}
+
+.welcome-section .eyebrow {
+    color: #60a5fa;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin: 0 0 12px;
+}
+
+.welcome-section h1 {
+    font-size: clamp(26px, 4vw, 40px);
+    margin: 0 0 12px;
+    color: #ffffff;
+}
+
+.welcome-section p {
+    color: #c0c3c8;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* ==============================
+   ANIMATED CHARACTERS
+============================== */
+
+.character-display {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 12px;
+    width: 240px;
+    height: 115px;
+    flex-shrink: 0;
+    padding-bottom: 6px;
+}
+
+.character {
+    width: 96px;
+    height: 96px;
+    flex-shrink: 0;
+
+    background-repeat: no-repeat;
+    background-size: 1152px 96px;
+
+    image-rendering: pixelated;
+
+    animation: character-run 1s steps(12) infinite;
+}
+
+.character-one {
+    background-image: url("assets/sprites/character1.png");
+}
+
+.character-two {
+    background-image: url("assets/sprites/character2.png");
+    animation-delay: -0.2s;
+}
+
+.character-platform {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: #777a7e;
+    border-bottom: 3px solid #25272a;
+}
+
+@keyframes character-run {
+    from {
+        background-position: 0 0;
+    }
+
+    to {
+        background-position: -1152px 0;
+    }
+}
+
+/* ==============================
+   BALANCE CARDS
+============================== */
+
+.balances {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.balance-card {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+
+    min-height: 155px;
+    padding: 26px;
+
+    background: rgba(30, 32, 36, 0.95);
+    border: 1px solid #55585d;
+    border-radius: 6px;
+
+    box-shadow: 0 4px 0 rgba(0, 0, 0, 0.2);
+
+    transition:
+        transform 0.2s,
+        background 0.2s;
+}
+
+.balance-card:hover {
+    transform: translateY(-3px);
+    background: #292c30;
+}
+
+.gold-card {
+    border-left: 4px solid #eab308;
+}
+
+.diamond-card {
+    border-left: 4px solid #38bdf8;
+}
+
+.balance-content {
+    flex: 1;
+    text-align: left;
+}
+
+.balance-heading {
+    color: #c4c7cc;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.balance-card h2 {
+    color: #ffffff;
+    font-size: 38px;
+    margin: 8px 0;
+}
+
+.balance-card p {
+    color: #b0b3b8;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* ==============================
+   PIXEL CURRENCY ICONS
+============================== */
+
+.pixel-coin {
+    position: relative;
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+
+    background: #c88a12;
+
+    clip-path: polygon(
+        25% 0,
+        75% 0,
+        75% 12%,
+        88% 12%,
+        88% 25%,
+        100% 25%,
+        100% 75%,
+        88% 75%,
+        88% 88%,
+        75% 88%,
+        75% 100%,
+        25% 100%,
+        25% 88%,
+        12% 88%,
+        12% 75%,
+        0 75%,
+        0 25%,
+        12% 25%,
+        12% 12%,
+        25% 12%
+    );
+}
+
+.pixel-coin::before {
+    content: "";
+    position: absolute;
+    inset: 6px;
+    background: #facc15;
+    clip-path: inherit;
+}
+
+.pixel-coin::after {
+    content: "G";
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    font-family: monospace;
+    font-size: 28px;
+    font-weight: bold;
+    color: #a66b0a;
+}
+
+.pixel-diamond {
+    width: 52px;
+    height: 48px;
+    flex-shrink: 0;
+
+    background: conic-gradient(
+        from 0deg at 50% 38%,
+        #b5f3ff 0deg 60deg,
+        #67e8f9 60deg 120deg,
+        #0ea5e9 120deg 180deg,
+        #0284c7 180deg 240deg,
+        #38bdf8 240deg 300deg,
+        #e0faff 300deg 360deg
+    );
+
+    clip-path: polygon(
+        25% 0,
+        75% 0,
+        100% 35%,
+        50% 100%,
+        0 35%
+    );
+}
+
+/* ==============================
+   DIAMOND STORE
+============================== */
+
+.store-section {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+
+    margin-top: 22px;
+    padding: 25px;
+
+    background: rgba(30, 37, 44, 0.96);
+    border: 1px solid #4c626f;
+    border-radius: 6px;
+}
+
+.store-info {
+    flex: 1;
+}
+
+.store-info h2 {
+    color: #ffffff;
+    font-size: 22px;
+    margin: 0 0 8px;
+}
+
+.store-info p {
+    color: #bfc5cd;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.store-button {
+    display: inline-block;
+    padding: 14px 22px;
+
+    background: #2563eb;
+    border: 1px solid #60a5fa;
+    border-radius: 5px;
+
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+
+    box-shadow: 0 3px 0 #173c8c;
+
+    transition: background 0.2s;
+}
+
+.store-button:hover {
+    background: #3b82f6;
+}
+
+.store-button:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 #173c8c;
+}
+
+/* ==============================
+   ACCOUNT SETTINGS
+============================== */
+
+.account-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    margin-top: 22px;
+    padding: 22px 25px;
+
+    background: rgba(30, 32, 36, 0.95);
+    border: 1px solid #55585d;
+    border-radius: 6px;
+}
+
+.account-section h2 {
+    color: #ffffff;
+    font-size: 20px;
+    margin: 0 0 8px;
+}
+
+.account-section p {
+    color: #b0b3b8;
+    font-size: 14px;
+    margin: 0;
+}
+
+.dashboard-page #logoutButton {
+    width: auto;
+    margin: 0;
+    padding: 12px 20px;
+
+    background: transparent;
+    color: #fca5a5;
+    border: 1px solid #a34b59;
+    border-radius: 5px;
+
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.dashboard-page #logoutButton:hover {
+    background: #542a3a;
+}
+
+.dashboard-page #message {
+    color: #fca5a5;
+    margin-top: 20px;
+}
+
+/* ==============================
+   MOBILE SUPPORT
+============================== */
+
+@media (max-width: 750px) {
+
+    .dashboard-nav {
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .dashboard-main {
+        margin: 25px auto;
+    }
+
+    .welcome-section {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 0;
+    }
+
+    .character-display {
+        align-self: center;
+    }
+
+    .balances {
+        grid-template-columns: 1fr;
+    }
+
+    .balance-card {
+        min-height: 130px;
+    }
+
+    .store-section,
+    .account-section {
+        flex-wrap: wrap;
+    }
+
+    .store-button {
+        width: 100%;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .character {
+        animation: none;
+    }
+
+    .balance-card {
+        transition: none;
+    }
+
+    .balance-card:hover {
+        transform: none;
+    }
+}
