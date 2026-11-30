@@ -229,3 +229,46 @@ body {
         margin: 35px auto;
     }
 }
+
+/* Stripe Purchase Buttons */
+
+.package-card button {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #60a5fa;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.package-card button:hover:not(:disabled) {
+    background: #3b82f6;
+}
+
+.package-card button:disabled {
+    background: #334155;
+    border-color: #475569;
+    color: #a5b4ce;
+    cursor: not-allowed;
+}
+
+.test-mode {
+    font-size: 12px;
+    color: #facc15 !important;
+    letter-spacing: 1px;
+}
+
+#shopMessage.success {
+    color: #86efac;
+}
+
+#shopMessage.error {
+    color: #fca5a5;
+}
+
+#shopMessage.info {
+    color: #93c5fd;
+}
