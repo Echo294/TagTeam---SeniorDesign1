@@ -137,12 +137,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const result = await response.json();
 
             if (response.ok) {
-                message.textContent =
-                    `Welcome back, ${result.username}!`;
-
-                message.style.color = "#4ade80";
-
-                loginForm.reset();
+                window.location.href = "dashboard.html";
 
             } else {
                 message.textContent =
@@ -163,4 +158,61 @@ document.addEventListener("DOMContentLoaded", () => {
             button.disabled = false;
         }
     });
+});
+
+
+document.addEventListener("DOMContentLoaded", () => {
+    const usernameElement = document.getElementById("playerUsername");
+
+    if (!usernameElement) return;
+
+    const goldElement = document.getElementById("playerGold");
+    const premiumElement = document.getElementById("playerPremium");
+    const logoutButton = document.getElementById("logoutButton");
+    const message = document.getElementById("message");
+
+    async function loadDashboard() {
+        try {
+            const response = await fetch("/api/me");
+
+            if (response.status === 401) {
+                window.location.href = "login.html";
+                return;
+            }
+
+            if (!response.ok) {
+                throw new Error("Could not load player information.");
+            }
+
+            const player = await response.json();
+
+            usernameElement.textContent = player.username;
+            goldElement.textContent = player.gold;
+            premiumElement.textContent = player.premium_currency;
+
+        } catch (error) {
+            console.error(error);
+            message.textContent = "Unable to load your account.";
+        }
+    }
+
+    logoutButton.addEventListener("click", async () => {
+        try {
+            const response = await fetch("/api/logout", {
+                method: "POST"
+            });
+
+            if (!response.ok) {
+                throw new Error("Logout failed.");
+            }
+
+            window.location.href = "login.html";
+
+        } catch (error) {
+            console.error(error);
+            message.textContent = "Could not log out.";
+        }
+    });
+
+    loadDashboard();
 });
