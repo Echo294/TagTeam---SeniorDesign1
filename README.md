@@ -85,3 +85,17 @@ into three main components.
 Developed collaboratively as a Central Michigan University
 Computer Science senior design project.
 
+## Application Screenshots
+
+### Landing Page
+![Landing Page](Screenshot%202026-12-02%20233410.png)
+
+### Login and Registration
+![Login](Screenshot%202026-12-02%20233519.png)
+
+### Account Dashboard
+![Dashboard](Screenshot%202026-12-02%20233541.png)
+
+### Premium Currency Store
+![Store](Screenshot%202026-12-02%20233552.png)
+
