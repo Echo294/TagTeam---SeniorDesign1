@@ -109,6 +109,8 @@ namespace GMTK.PlatformerToolkit {
             //Get velocity from Kit's Rigidbody 
             velocity = body.linearVelocity;
 
+            Debug.Log(gravMultiplier);
+
             //Keep trying to do a jump, for as long as desiredJump is true
             if (desiredJump) {
                 DoAJump();
@@ -187,6 +189,8 @@ namespace GMTK.PlatformerToolkit {
 
                 //If we have double jump on, allow us to jump again (but only once)
                 canJumpAgain = (maxAirJumps == 1 && canJumpAgain == false);
+
+                setPhysics();
 
                 //Determine the power of the jump, based on our gravity and stats
                 jumpSpeed = Mathf.Sqrt(-2f * Physics2D.gravity.y * body.gravityScale * jumpHeight);

@@ -45,6 +45,7 @@ namespace GMTK.PlatformerToolkit {
         }
 
         public void OnMovement(InputAction.CallbackContext context) {
+            Debug.Log(context);
             //This is called when you input a direction on a valid input type, such as arrow keys or analogue stick
             //The value will read -1 when pressing left, 0 when idle, and 1 when pressing right.
 
