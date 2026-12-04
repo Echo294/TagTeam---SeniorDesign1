@@ -17,9 +17,9 @@ MonoBehaviour:
   _topSpeed: 9.01
   _decel: 76
   _turnSpeed: 76
-  _jumpHeight: 2.25
-  _timeToApex: 0.38
-  _DMM: 5.23
+  _jumpHeight: 3.69
+  _timeToApex: 0.44
+  _DMM: 2.35
   _airControl: 80
   _airControlActual: 80
   _airBrake: 80

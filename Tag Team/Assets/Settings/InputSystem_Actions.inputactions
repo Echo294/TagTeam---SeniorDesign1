@@ -473,7 +473,7 @@
                 {
                     "name": "WASD",
                     "id": "83f60920-7674-4fc6-a194-a9ba3c2f5437",
-                    "path": "Dpad",
+                    "path": "1DAxis",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -482,30 +482,8 @@
                     "isPartOfComposite": false
                 },
                 {
-                    "name": "up",
+                    "name": "Negative",
                     "id": "8a452411-1028-467b-a0cf-1afc54034865",
-                    "path": "<Keyboard>/upArrow",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";Keyboard&Mouse",
-                    "action": "MoveP2",
-                    "isComposite": false,
-                    "isPartOfComposite": true
-                },
-                {
-                    "name": "down",
-                    "id": "058c3e43-872c-4a6d-bcff-36624f5900cd",
-                    "path": "<Keyboard>/downArrow",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";Keyboard&Mouse",
-                    "action": "MoveP2",
-                    "isComposite": false,
-                    "isPartOfComposite": true
-                },
-                {
-                    "name": "left",
-                    "id": "69225979-c951-4dc9-910d-d7de6f5620ed",
                     "path": "<Keyboard>/leftArrow",
                     "interactions": "",
                     "processors": "",
@@ -515,8 +493,8 @@
                     "isPartOfComposite": true
                 },
                 {
-                    "name": "right",
-                    "id": "bd5c8bff-c2f2-4fcd-99cf-9b202af21aa8",
+                    "name": "Positive",
+                    "id": "058c3e43-872c-4a6d-bcff-36624f5900cd",
                     "path": "<Keyboard>/rightArrow",
                     "interactions": "",
                     "processors": "",

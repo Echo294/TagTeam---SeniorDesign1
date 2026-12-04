@@ -2481,7 +2481,7 @@ MonoBehaviour:
   jumpCutOff: 1
   speedLimit: 200
   coyoteTime: 0.15
-  jumpBuffer: 0.1
+  jumpBuffer: 0
   jumpSpeed: 0
   gravMultiplier: 0
   canJumpAgain: 0

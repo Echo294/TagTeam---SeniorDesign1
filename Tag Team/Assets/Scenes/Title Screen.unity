@@ -515,7 +515,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MainMenuManager
   startButton: {fileID: 1007099329}
   storeButton: {fileID: 71732372}
-  gameSceneName: Platformer Tester
+  gameSceneName: Demo Scene
   linkTextFile: {fileID: 4900000, guid: 4fa9905487ddb494494966b0bd7a45e4, type: 3}
 --- !u!1 &796083237
 GameObject:
